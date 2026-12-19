@@ -1,0 +1,10 @@
+# large or machine-local artifacts (models, data and checkpoints live on Hugging Face)
+.venv/
+models/
+data/
+runs/
+checkpoints/
+logs/
+release/
+__pycache__/
+*.pyc

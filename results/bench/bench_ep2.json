@@ -1,0 +1,21 @@
+{
+ "label": "ep2",
+ "model": "models/medgemma-2-E4B-it-NVFP4",
+ "max_tokens": 512,
+ "levels": [
+  {
+   "concurrency": 8,
+   "requests": 96,
+   "output_tokens": 36795,
+   "wall_s": 50.44,
+   "tok_per_s": 729.5,
+   "per_request_tok_per_s": 107.5,
+   "mean_acceptance_length": 2.635
+  }
+ ],
+ "per_domain": {
+  "medqa": 2.948,
+  "pubmedqa": 3.076,
+  "chat": 2.245
+ }
+}

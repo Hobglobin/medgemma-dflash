@@ -1,0 +1,21 @@
+{
+ "label": "smoketest",
+ "model": "models/medgemma-2-E4B-it-NVFP4",
+ "max_tokens": 64,
+ "levels": [
+  {
+   "concurrency": 1,
+   "requests": 8,
+   "output_tokens": 512,
+   "wall_s": 13.41,
+   "tok_per_s": 38.2,
+   "per_request_tok_per_s": 38.3,
+   "mean_acceptance_length": 1.0
+  }
+ ],
+ "per_domain": {
+  "medqa": 1.0,
+  "pubmedqa": 1.0,
+  "chat": 1.0
+ }
+}
