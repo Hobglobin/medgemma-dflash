@@ -52,7 +52,6 @@ uv pip install --python .venv/bin/python vllm==0.35.0 speculators==0.10.0 "nvidi
 | `results/eval/` | Per-question MedQA / MedMCQA / PubMedQA results (gzipped JSON) for BF16, NVFP4 and NVFP4 + drafter |
 | `docs/pipeline.md` | Step-by-step pipeline guide with timings |
 | `docs/findings.md` | Benchmarks, benefit, risks and lessons learned |
-| `docs/hf_field_report.md` | Draft field report for the MedGemma 2 MTP discussion on Hugging Face |
 | `docs/model-cards/` | Copies of the three Hugging Face cards |
 
 All scripts run from the repository root (they `cd` there themselves) and use relative paths: `models/`, `data/`,
