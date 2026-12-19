@@ -121,7 +121,9 @@ also changes with batch size on this setup. Accuracy is unchanged.
 - **Validation (10% held out):** loss 0.632, first drafted token correct 73%, expected acceptance length 3.19
   (offline estimate; live serving measured 2.41 on BF16 and 2.32 on NVFP4).
 
-To retrain for your own MedGemma version, see [`training/`](./training).
+To retrain for your own MedGemma version, see [`training/`](./training) or the full project repository,
+[github.com/Hobglobin/medgemma-dflash](https://github.com/Hobglobin/medgemma-dflash), which also has every benchmark
+result and the per-question evaluation outputs.
 
 ## Limitations
 
